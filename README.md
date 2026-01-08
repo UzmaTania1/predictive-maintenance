@@ -193,3 +193,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## ⭐ Show Your Support
 
 Give a ⭐ if this project helped you!
+
+---
+
+## 🙏 Acknowledgments
+
+- Scikit-learn team for ML algorithms
+- Flask team for the web framework
+- The open-source community
