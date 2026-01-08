@@ -178,9 +178,9 @@ curl -X POST http://localhost:5000/predict \
 
 ## 👤 Author
 
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
+**Uzma Tania**
+- GitHub: [@UzmaTania1](https://github.com/UzmaTania1)
+- LinkedIn: [Connect with me](https://linkedin.com/in/)
 
 ---
 
