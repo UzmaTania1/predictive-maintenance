@@ -22,6 +22,7 @@ import sys
 import os
 
 # Change to the directory where this script is located
+# Flask REST API with /health, /model/info, and /predict endpoints
 script_dir = os.path.dirname(os.path.abspath(__file__))
 os.chdir(script_dir)
 
