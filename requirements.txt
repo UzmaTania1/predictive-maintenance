@@ -1,0 +1,23 @@
+# ==============================================
+# PREDICTIVE MAINTENANCE PROJECT - REQUIREMENTS
+# ==============================================
+# Install with: pip install -r requirements.txt
+
+# Core packages (REQUIRED)
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+scipy
+
+# API packages (REQUIRED for Week 4)
+Flask
+Flask-CORS
+requests
+
+# Optional packages (for better models)
+xgboost
+lightgbm
+imbalanced-learn
+

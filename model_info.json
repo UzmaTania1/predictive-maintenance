@@ -1,0 +1,12 @@
+{
+  "model_name": "Logistic Regression",
+  "metrics": {
+    "Accuracy": 0.9924768518518519,
+    "Precision": 0.0,
+    "Recall": 0.0,
+    "F1-Score": 0.0,
+    "ROC-AUC": 0.9143022582513028
+  },
+  "feature_count": 86,
+  "training_date": "2026-01-06 18:41:34"
+}

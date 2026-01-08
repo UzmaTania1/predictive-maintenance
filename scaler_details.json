@@ -1,0 +1,350 @@
+{
+  "scaler_type": "StandardScaler",
+  "number_of_features": 86,
+  "features": {
+    "vibration": {
+      "mean": 0.527232,
+      "std": 0.1305
+    },
+    "temperature": {
+      "mean": 65.631697,
+      "std": 3.537966
+    },
+    "pressure": {
+      "mean": 99.239753,
+      "std": 5.682591
+    },
+    "temperature_rolling_mean_6h": {
+      "mean": 65.604801,
+      "std": 2.341301
+    },
+    "temperature_rolling_std_6h": {
+      "mean": 2.768322,
+      "std": 0.968051
+    },
+    "temperature_rolling_min_6h": {
+      "mean": 61.906546,
+      "std": 3.077237
+    },
+    "temperature_rolling_max_6h": {
+      "mean": 69.271298,
+      "std": 2.308042
+    },
+    "temperature_rolling_mean_12h": {
+      "mean": 65.605767,
+      "std": 2.181751
+    },
+    "temperature_rolling_std_12h": {
+      "mean": 2.843355,
+      "std": 0.716633
+    },
+    "temperature_rolling_min_12h": {
+      "mean": 60.861708,
+      "std": 2.942516
+    },
+    "temperature_rolling_max_12h": {
+      "mean": 70.273724,
+      "std": 1.984259
+    },
+    "temperature_rolling_mean_24h": {
+      "mean": 65.598459,
+      "std": 2.098656
+    },
+    "temperature_rolling_std_24h": {
+      "mean": 2.881709,
+      "std": 0.566573
+    },
+    "temperature_rolling_min_24h": {
+      "mean": 59.933909,
+      "std": 2.838903
+    },
+    "temperature_rolling_max_24h": {
+      "mean": 71.145781,
+      "std": 1.712571
+    },
+    "vibration_rolling_mean_6h": {
+      "mean": 0.52714,
+      "std": 0.09701
+    },
+    "vibration_rolling_std_6h": {
+      "mean": 0.087219,
+      "std": 0.038245
+    },
+    "vibration_rolling_min_6h": {
+      "mean": 0.410283,
+      "std": 0.135656
+    },
+    "vibration_rolling_max_6h": {
+      "mean": 0.642779,
+      "std": 0.082556
+    },
+    "vibration_rolling_mean_12h": {
+      "mean": 0.527144,
+      "std": 0.092987
+    },
+    "vibration_rolling_std_12h": {
+      "mean": 0.089628,
+      "std": 0.03235
+    },
+    "vibration_rolling_min_12h": {
+      "mean": 0.376682,
+      "std": 0.140013
+    },
+    "vibration_rolling_max_12h": {
+      "mean": 0.675783,
+      "std": 0.070941
+    },
+    "vibration_rolling_mean_24h": {
+      "mean": 0.527087,
+      "std": 0.090405
+    },
+    "vibration_rolling_std_24h": {
+      "mean": 0.091242,
+      "std": 0.029233
+    },
+    "vibration_rolling_min_24h": {
+      "mean": 0.346432,
+      "std": 0.142853
+    },
+    "vibration_rolling_max_24h": {
+      "mean": 0.705558,
+      "std": 0.05997
+    },
+    "pressure_rolling_mean_6h": {
+      "mean": 99.194744,
+      "std": 3.55685
+    },
+    "pressure_rolling_std_6h": {
+      "mean": 4.599942,
+      "std": 1.5685
+    },
+    "pressure_rolling_min_6h": {
+      "mean": 93.166921,
+      "std": 3.737784
+    },
+    "pressure_rolling_max_6h": {
+      "mean": 105.400936,
+      "std": 4.638378
+    },
+    "pressure_rolling_mean_12h": {
+      "mean": 99.190686,
+      "std": 3.286134
+    },
+    "pressure_rolling_std_12h": {
+      "mean": 4.715469,
+      "std": 1.116166
+    },
+    "pressure_rolling_min_12h": {
+      "mean": 91.495739,
+      "std": 3.244793
+    },
+    "pressure_rolling_max_12h": {
+      "mean": 107.131429,
+      "std": 4.393778
+    },
+    "pressure_rolling_mean_24h": {
+      "mean": 99.177847,
+      "std": 3.129844
+    },
+    "pressure_rolling_std_24h": {
+      "mean": 4.77587,
+      "std": 0.847817
+    },
+    "pressure_rolling_min_24h": {
+      "mean": 89.980122,
+      "std": 2.811554
+    },
+    "pressure_rolling_max_24h": {
+      "mean": 108.638851,
+      "std": 4.183796
+    },
+    "temperature_lag_1h": {
+      "mean": 65.603535,
+      "std": 3.560462
+    },
+    "temperature_lag_2h": {
+      "mean": 65.610437,
+      "std": 3.566513
+    },
+    "temperature_lag_3h": {
+      "mean": 65.596339,
+      "std": 3.561009
+    },
+    "temperature_lag_6h": {
+      "mean": 65.605342,
+      "std": 3.549121
+    },
+    "temperature_lag_12h": {
+      "mean": 65.59846,
+      "std": 3.570511
+    },
+    "temperature_lag_24h": {
+      "mean": 65.595917,
+      "std": 3.563347
+    },
+    "vibration_lag_1h": {
+      "mean": 0.527209,
+      "std": 0.129785
+    },
+    "vibration_lag_2h": {
+      "mean": 0.526827,
+      "std": 0.130342
+    },
+    "vibration_lag_3h": {
+      "mean": 0.527738,
+      "std": 0.130417
+    },
+    "vibration_lag_6h": {
+      "mean": 0.527104,
+      "std": 0.129807
+    },
+    "vibration_lag_12h": {
+      "mean": 0.526663,
+      "std": 0.130668
+    },
+    "vibration_lag_24h": {
+      "mean": 0.526994,
+      "std": 0.129807
+    },
+    "pressure_lag_1h": {
+      "mean": 99.194814,
+      "std": 5.669464
+    },
+    "pressure_lag_2h": {
+      "mean": 99.212004,
+      "std": 5.703511
+    },
+    "pressure_lag_3h": {
+      "mean": 99.138778,
+      "std": 5.708565
+    },
+    "pressure_lag_6h": {
+      "mean": 99.178952,
+      "std": 5.665755
+    },
+    "pressure_lag_12h": {
+      "mean": 99.144718,
+      "std": 5.675227
+    },
+    "pressure_lag_24h": {
+      "mean": 99.20452,
+      "std": 5.691499
+    },
+    "temperature_roc_1h": {
+      "mean": 0.028121,
+      "std": 4.135844
+    },
+    "temperature_roc_6h": {
+      "mean": 0.025291,
+      "std": 4.140891
+    },
+    "temperature_roc_24h": {
+      "mean": 0.048851,
+      "std": 4.186081
+    },
+    "vibration_roc_1h": {
+      "mean": 3.8e-05,
+      "std": 0.134916
+    },
+    "vibration_roc_6h": {
+      "mean": 7.2e-05,
+      "std": 0.133591
+    },
+    "vibration_roc_24h": {
+      "mean": 0.00027,
+      "std": 0.138314
+    },
+    "pressure_roc_1h": {
+      "mean": 0.044301,
+      "std": 6.889013
+    },
+    "pressure_roc_6h": {
+      "mean": 0.062622,
+      "std": 6.779743
+    },
+    "pressure_roc_24h": {
+      "mean": 0.00132,
+      "std": 6.954814
+    },
+    "temp_pressure_ratio": {
+      "mean": 0.664234,
+      "std": 0.062234
+    },
+    "temp_vibration_product": {
+      "mean": 34.774766,
+      "std": 9.767914
+    },
+    "vibration_pressure_ratio": {
+      "mean": 0.005359,
+      "std": 0.001521
+    },
+    "combined_stress": {
+      "mean": 127.601359,
+      "std": 5.330483
+    },
+    "temperature_ema": {
+      "mean": 65.601769,
+      "std": 2.086603
+    },
+    "temperature_cumsum": {
+      "mean": 283225.707093,
+      "std": 164525.284689
+    },
+    "temperature_zscore": {
+      "mean": 0.008472,
+      "std": 0.97243
+    },
+    "vibration_ema": {
+      "mean": 0.527142,
+      "std": 0.089758
+    },
+    "vibration_cumsum": {
+      "mean": 2279.189261,
+      "std": 1334.522796
+    },
+    "vibration_zscore": {
+      "mean": -0.003819,
+      "std": 0.961678
+    },
+    "pressure_ema": {
+      "mean": 99.189215,
+      "std": 3.113643
+    },
+    "pressure_cumsum": {
+      "mean": 428435.73821,
+      "std": 247617.23869
+    },
+    "pressure_zscore": {
+      "mean": 0.014496,
+      "std": 0.985422
+    },
+    "hour": {
+      "mean": 11.420428,
+      "std": 6.919304
+    },
+    "day_of_week": {
+      "mean": 2.893084,
+      "std": 1.978545
+    },
+    "day_of_month": {
+      "mean": 15.511719,
+      "std": 8.694442
+    },
+    "month": {
+      "mean": 1.483218,
+      "std": 0.499718
+    },
+    "is_weekend": {
+      "mean": 0.260995,
+      "std": 0.439177
+    },
+    "hour_sin": {
+      "mean": 0.006522,
+      "std": 0.704179
+    },
+    "hour_cos": {
+      "mean": -0.000654,
+      "std": 0.709992
+    }
+  }
+}
