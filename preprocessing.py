@@ -6,6 +6,7 @@ from scipy import stats
 import os
 
 # Change to the directory where this script is located
+# This ensures the script works from any directory
 script_dir = os.path.dirname(os.path.abspath(__file__))
 os.chdir(script_dir)
 
